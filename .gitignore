@@ -1,0 +1,23 @@
+# Секреты и ключи — НИКОГДА не загружать
+.env
+*.env
+credentials*
+
+# Сертификаты локальные (наш crt — публичный, но на всякий случай исключим приватные ключи)
+*.key
+*.pem
+
+# Кэш и системные файлы Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# ОС
+Thumbs.db
+.DS_Store
